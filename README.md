@@ -1,3 +1,5 @@
+
+
 # 🏘️ Rent Check NZ
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B5L2WE9)
 
@@ -71,7 +73,7 @@ Follow these instructions to set up the project on your local machine for develo
 
 4. Start the development server:
    ```
-   npm run dev
+   npm start
    ```
 
 The application should now be running on `http://localhost:3000`.
